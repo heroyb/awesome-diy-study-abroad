@@ -1,14 +1,14 @@
 <!-- 本文件由 scripts/build.mjs 自动生成，请修改 data/ 后运行 node scripts/build.mjs -->
 # Awesome DIY Study Abroad · 出国留学 DIY 省钱攻略与免费工具清单
 
-[![Data synced](https://img.shields.io/badge/data_synced-2026--12--08-blue)](data/)
+[![Data synced](https://img.shields.io/badge/data_synced-2026--12--09-blue)](data/)
 [![Countries](https://img.shields.io/badge/destinations-23-success)](#23-国留学花费与毕业工签对比)
 [![Scholarships](https://img.shields.io/badge/official_scholarships-40-purple)](#40-项官方与高校奖学金)
 [![License: CC BY 4.0](https://img.shields.io/badge/data-CC_BY_4.0-lightgrey)](LICENSE)
 
 一份给 **自己 DIY 申请留学、想省下中介费** 的同学准备的开放清单：23 国真实花费、40 项官方奖学金、雅思 6.5 可申的 QS 前 100 项目，以及一批**免登录即可使用**的免费工具。所有条目附官方出处，数据可直接下载复用（JSON / CSV）。
 
-> 在线检索与工具主站：**[abroadsail.com](https://abroadsail.com/?utm_source=github&utm_medium=awesome&utm_campaign=readme_top)** · 中国内地网络直连 · 数据同步于 2026-12-08
+> 在线检索与工具主站：**[abroadsail.com](https://abroadsail.com/?utm_source=github&utm_medium=awesome&utm_campaign=readme_top)** · 中国内地网络直连 · 数据同步于 2026-12-09
 >
 > 平台不设顾问、不代填、不代交、不承诺录取结果。所有学费、语言门槛、截止日期与签证政策以学校及各国官方最新公告为准。
 
