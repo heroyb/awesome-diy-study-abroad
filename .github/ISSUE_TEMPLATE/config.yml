@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 打开 AbroadSail 免费工具
+    url: https://abroadsail.com/?utm_source=github&utm_medium=issue_chooser&utm_campaign=awesome
+    about: 预算模拟器、GPA 换算、倒推时间轴、中留服名单检索，免登录即可使用
+  - name: 不方便用 GitHub？发邮件反馈
+    url: mailto:hello@abroadsail.com
+    about: hello@abroadsail.com

@@ -1,0 +1,28 @@
+name: 数据纠错
+description: 学费、语言门槛、截止日期或链接与官网不一致
+title: "[纠错] "
+labels: [data-correction]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: 出错位置
+      description: 院校 / 专业 / 奖学金名称，或页面链接
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: 哪里不对
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 官方出处链接
+      placeholder: https://
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "请勿填写个人信息。所有数据以学校官网最新公告为准。"

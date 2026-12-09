@@ -1,0 +1,37 @@
+name: Issue auto-reply
+
+# 用户通过 issue 表单提交「求补充院校 / 数据纠错」后自动回复确认，降低人工回复成本。
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  reply:
+    if: contains(join(github.event.issue.labels.*.name, ','), 'school-request') || contains(join(github.event.issue.labels.*.name, ','), 'data-correction')
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const labels = context.payload.issue.labels.map(l => l.name);
+            const isRequest = labels.includes('school-request');
+            const body = isRequest
+              ? [
+                  '感谢提交！我们会按官网公开信息核对后补录，上线后会在这里回复并附链接。',
+                  '',
+                  '在等待期间，可以先用这些免费工具：',
+                  '- 预算模拟器：https://abroadsail.com/tools/budget/?utm_source=github&utm_medium=issue&utm_campaign=auto_reply',
+                  '- 中留服认证名单检索：https://abroadsail.com/registry/?utm_source=github&utm_medium=issue&utm_campaign=auto_reply',
+                  '',
+                  '<sub>AbroadSail 不设顾问、不代填、不代交、不承诺录取结果；所有要求以学校官网最新公告为准。</sub>',
+                ].join('\n')
+              : [
+                  '感谢指出！我们会对照学校官网核对，修正后会在这里回复。',
+                  '',
+                  '<sub>所有要求以学校官网最新公告为准。</sub>',
+                ].join('\n');
+            await github.rest.issues.createComment({ ...context.repo, issue_number: context.issue.number, body });

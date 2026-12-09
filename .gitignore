@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+site/
+.env
+.env.*
+*.log
+links.txt
+lychee-report.md
+body.md
+report.md

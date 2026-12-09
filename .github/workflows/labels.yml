@@ -1,0 +1,25 @@
+name: Sync labels
+
+# 首次推送或手动运行时创建自动化所需标签（issue 表单与巡检依赖这些标签）。
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/labels.yml']
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  labels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create school-request  --color 0E8A16 --description "求补充院校/专业" --force
+          gh label create data-correction --color D93F0B --description "数据纠错" --force
+          gh label create broken-link     --color B60205 --description "每周巡检发现的失效链接" --force
+          gh label create site-down       --color 000000 --description "站点可用性告警" --force

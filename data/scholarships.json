@@ -1,0 +1,466 @@
+[
+  {
+    "region": "全球适用（中国公派）",
+    "name_zh": "CSC 国家建设高水平大学公派研究生项目",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "phd"
+    ],
+    "typical_deadline": "每年 3 月 10 日 – 4 月 1 日（校内初审更早）",
+    "summary": "按国别发生活费（如美 US$1,900–2,200/月、欧 €1,350/月）+ 往返机票 + 签证费（学费由外方免除或合作渠道覆盖）"
+  },
+  {
+    "region": "欧洲多国联培",
+    "name_zh": "欧盟 Erasmus Mundus 联合硕士全额奖学金（EMJM）",
+    "coverage": "全额",
+    "apply_mode": "随网申自动评定",
+    "degrees": [
+      "master"
+    ],
+    "typical_deadline": "每年 10 月 – 次年 2 月（多数集中在 12–1 月）",
+    "summary": "全免 2 年学费 + €1,400/月生活津贴（最高 24 个月共 €33,600）+ 医疗与意外保险"
+  },
+  {
+    "region": "英国",
+    "name_zh": "英国政府志奋领奖学金（Chevening）",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "master"
+    ],
+    "typical_deadline": "每年 8 月 – 10 月初",
+    "summary": "全额学费（MBA 有上限）+ 赴英月度生活费 + 往返国际机票 + 签证与安家津贴"
+  },
+  {
+    "region": "英国",
+    "name_zh": "英国文化教育协会「非凡英国」奖学金（GREAT · 中国）",
+    "coverage": "部分减免",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "master"
+    ],
+    "typical_deadline": "每年 4 月 – 6 月（各校独立截止）",
+    "summary": "至少 £10,000 学费减免（适用于 1 年制授课型硕士）"
+  },
+  {
+    "region": "英国",
+    "name_zh": "牛津大学克拉伦登全额奖学金（Clarendon Fund）",
+    "coverage": "全额",
+    "apply_mode": "随网申自动评定",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "每年 12 月 – 次年 1 月（依专业轮次）",
+    "summary": "全额学费 + 年度生活补助（2026/27 UKRI 标准 £21,805/年）"
+  },
+  {
+    "region": "英国",
+    "name_zh": "剑桥大学盖茨全额奖学金（Gates Cambridge）",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "国际轮：12 月初或 1 月初（依专业）",
+    "summary": "全额学费 + £23,152/年生活津贴 + 往返机票 + 签证/IHS 医疗费 + 学术/家庭补助"
+  },
+  {
+    "region": "英国",
+    "name_zh": "UCL 全球硕士奖学金（Global Master’s Scholarship）",
+    "coverage": "部分减免",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "master"
+    ],
+    "typical_deadline": "每年 5 月初",
+    "summary": "£15,000 资助（1 年制直接抵扣学费，2 年制分两年发放）"
+  },
+  {
+    "region": "美国",
+    "name_zh": "美国顶尖藤校/MIT 国际生 Need-Blind 助学金",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "bachelor"
+    ],
+    "typical_deadline": "早申 11 月 1 日 / 常规轮 1 月 1–5 日",
+    "summary": "100% 满足核定家庭经济需求（无贷款纯助学金，最高全免学费+食宿）"
+  },
+  {
+    "region": "美国",
+    "name_zh": "斯坦福大学奈特-汉尼斯学者全额奖学金（KHS）",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "每年 10 月初（KHS 截止）+ 12 月 1 日（专业）",
+    "summary": "最高 3 年全额学费 + 生活与学术津贴 + 年度差旅与安家补助"
+  },
+  {
+    "region": "加拿大",
+    "name_zh": "多伦多大学皮尔逊国际本科全额奖学金",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "bachelor"
+    ],
+    "typical_deadline": "每年 10 月（高中提名）– 11 月初（奖学金截止）",
+    "summary": "4 年全额学费 + 书本费 + 杂费 + 全额校内住宿支持"
+  },
+  {
+    "region": "加拿大",
+    "name_zh": "UBC 国际学者计划奖学金（ISP）",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "bachelor"
+    ],
+    "typical_deadline": "每年 12 月初",
+    "summary": "按学术与经济需求评定，最高覆盖 4 年全额学费与生活费"
+  },
+  {
+    "region": "澳大利亚",
+    "name_zh": "澳大利亚政府 RTP 科研全奖 / 墨尔本大学研究生科研全奖",
+    "coverage": "全额",
+    "apply_mode": "随网申自动评定",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "分轮次滚动（如墨大主轮：10/31、01/31、05/15）",
+    "summary": "全免学费 + 免税生活费（2027 联邦 RTP 基线 A$35,550/年；墨大加码至 A$41,100/年）+ 机票与 OSHC 医保"
+  },
+  {
+    "region": "新西兰",
+    "name_zh": "奥克兰大学国际学生卓越奖学金",
+    "coverage": "部分减免",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "typical_deadline": "每年两轮（Sem 1：10 月拿 Offer / 11 月初交表）",
+    "summary": "首年必修学费减免 25%"
+  },
+  {
+    "region": "德国",
+    "name_zh": "德国学术交流中心 DAAD 奖学金（EPOS / 研究生奖）",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "每年 6–11 月（依具体项目）",
+    "summary": "硕士 €992/月、博士 €1,400/月 + 医疗意外险 + 差旅补贴 + 德语班（配合德国公立免学费）"
+  },
+  {
+    "region": "瑞士",
+    "name_zh": "ETH Zurich 卓越学者与机遇全奖（ESOP）",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "master"
+    ],
+    "typical_deadline": "每年 11 月 1 日 – 11 月 30 日",
+    "summary": "全免学费 + 每学期 CHF 13,500 生活与学习津贴（覆盖整个硕士学制）"
+  },
+  {
+    "region": "瑞士",
+    "name_zh": "瑞士政府卓越奖学金（研究 / 博士 / 博士后）",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "phd"
+    ],
+    "typical_deadline": "每年 8 月下旬 – 11 月 30 日（中国通道）",
+    "summary": "CHF 2,450/月生活津贴 + 非欧盟医保 + 一次性住房补贴 + 回程机票补助（不含学费）"
+  },
+  {
+    "region": "荷兰",
+    "name_zh": "荷兰政府 NL Scholarship（原橙色郁金香/Holland 奖）",
+    "coverage": "部分减免",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "typical_deadline": "每年 2 月 1 日或 5 月 1 日（依院校）",
+    "summary": "首年一次性发放 €5,000 资助"
+  },
+  {
+    "region": "荷兰",
+    "name_zh": "TU Delft Justus & Louise van Effen 卓越全额奖学金",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "master"
+    ],
+    "typical_deadline": "每年 12 月 1 日（比专业截止早 1.5 个月）",
+    "summary": "全免 2 年非欧盟硕士学费（€51,266+）+ 生活费补助"
+  },
+  {
+    "region": "爱尔兰",
+    "name_zh": "爱尔兰政府国际教育全额奖学金（GOI-IES）",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "每年 1 月底 – 3 月中旬",
+    "summary": "全免 1 年学费与注册费 + €10,000 生活津贴"
+  },
+  {
+    "region": "法国",
+    "name_zh": "法国外交部埃菲尔卓越奖学金（France Excellence Eiffel）",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "校内提名 11–12 月 / 官方截止 1 月初",
+    "summary": "硕士 €1,200/月、博士 €2,000/月 + 国际机票 + 医保 + 住房补贴（公立校配合豁免近乎全免）"
+  },
+  {
+    "region": "新加坡",
+    "name_zh": "新加坡 SINGA 国际博士全额奖学金（A*STAR）",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "phd"
+    ],
+    "typical_deadline": "每年 12 月 1 日（8 月入学）/ 6 月 1 日（1 月入学）",
+    "summary": "全免 4 年博士学费 + S$2,700/月（通过 QE 后涨至 S$3,200/月）+ 机票与安家费（无服务期绑定）"
+  },
+  {
+    "region": "新加坡",
+    "name_zh": "新国立 NUS / 南洋理工 NTU 研究生科研全奖",
+    "coverage": "全额",
+    "apply_mode": "随网申自动评定",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "8 月入学：11 月 – 次年 1 月（NUS 约 1/15）",
+    "summary": "全免学费 + 国际博士 S$3,000/月（过 QE 另加 S$500/月）；NTU 研究硕 S$2,900/月，无绑定"
+  },
+  {
+    "region": "中国香港",
+    "name_zh": "香港政府博士研究生奖学金计划（HKPFS）",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "phd"
+    ],
+    "typical_deadline": "每年 12 月 1 日（12:00 HKT 严格截止）",
+    "summary": "HK$344,400/年（约 HK$28,700/月）+ HK$14,400/年学术差旅（8 大院校通常另配套学费全免与第 4 年资助）"
+  },
+  {
+    "region": "日本",
+    "name_zh": "日本政府文部科学省国费奖学金（MEXT）",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "使馆通道 4–6 月 / 大学推荐 10 月 – 次年 1 月",
+    "summary": "全免入学金与学费 + 往返机票 + 月度生活费（本科约 ¥11.7–12 万/月；硕博约 ¥14.3–14.5 万/月）"
+  },
+  {
+    "region": "韩国",
+    "name_zh": "韩国政府全球奖学金（GKS / 原 KGSP）",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "本科 GKS-U：9–11 月 / 硕博 GKS-G：2–3 月",
+    "summary": "全免学费 + 1 年韩语培训 + 往返机票 + 每月约 100–114 万韩元生活费 + 医保与安家费"
+  },
+  {
+    "region": "马来西亚",
+    "name_zh": "马来西亚国际奖学金（MIS）",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "每年 3 月 – 4 月初",
+    "summary": "全额学费覆盖 + RM 1,500/月生活津贴（不含机票与签证费）"
+  },
+  {
+    "region": "泰国",
+    "name_zh": "泰国朱拉隆功大学国际研究生全额奖学金",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "第一学期通常 5 月前后（依院系）",
+    "summary": "全免标准学费 + THB 16,000/月生活与住宿津贴 + 亚洲往返机票（单程上限 THB 12,000）"
+  },
+  {
+    "region": "印度尼西亚",
+    "name_zh": "印度尼西亚政府 KNB 全额奖学金",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "每年 2 月 – 3 月底",
+    "summary": "全免学费 + 1 年印尼语 BIPA 培训 + 月度生活费 + 书本/科研/安家津贴 + 医保与往返机票"
+  },
+  {
+    "region": "全球适用（中国公派）",
+    "name_zh": "CSC 创新型人才国际合作培养项目（硕/博）",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "每年 3 月 / 9 月（两批，依国内高校通知）",
+    "summary": "国家公派标准月度生活费 + 一次往返国际旅费 + 签证申请费（部分定向项目含学费资助）"
+  },
+  {
+    "region": "欧洲多国（带薪博士）",
+    "name_zh": "欧盟玛丽·居里博士网络全薪项目（MSCA Doctoral Networks）",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "phd"
+    ],
+    "typical_deadline": "全年滚动发布（多集中在 11 月 – 次年 4 月）",
+    "summary": "欧盟全职科研雇员合同：税前约 €3,400+/月基础薪资 + €600/月流动津贴 + 家庭津贴（免学费）"
+  },
+  {
+    "region": "英国（苏格兰）",
+    "name_zh": "苏格兰政府兰十字奖学金（Scotland’s Saltire Scholarships）",
+    "coverage": "部分减免",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "master"
+    ],
+    "typical_deadline": "每年 5 月底",
+    "summary": "£8,000 学费减免（面向 1 年制全日制授课型硕士）"
+  },
+  {
+    "region": "美国",
+    "name_zh": "美国研究型大学博士全额资助（RA / TA / Fellowship）",
+    "coverage": "全额",
+    "apply_mode": "随网申自动评定",
+    "degrees": [
+      "phd"
+    ],
+    "typical_deadline": "每年 12 月 1 日 – 12 月 15 日",
+    "summary": "全额学费减免（Tuition Waiver）+ 健康保险 + US$30,000–48,000/年生活津贴（5 年常规保障）"
+  },
+  {
+    "region": "加拿大",
+    "name_zh": "加拿大 Vanier 国家博士全额奖学金（Vanier CGS）",
+    "coverage": "全额",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "phd"
+    ],
+    "typical_deadline": "每年 9 月 – 10 月底（校内提名截止通常在 9 月）",
+    "summary": "CA$50,000/年 × 3 年（总额 CA$150,000，覆盖学费与生活费）"
+  },
+  {
+    "region": "澳大利亚",
+    "name_zh": "悉尼大学副校长国际优秀奖学金（VCIS）",
+    "coverage": "部分减免",
+    "apply_mode": "随网申自动评定",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "typical_deadline": "分轮自动评审（S1 约 10–1 月，S2 约 4–6 月）",
+    "summary": "最高 A$40,000 学费减免（分 A$5,000 / A$10,000 / A$20,000 / A$40,000 四档）"
+  },
+  {
+    "region": "澳大利亚",
+    "name_zh": "新南威尔士大学国际学生奖学金（UNSW International）",
+    "coverage": "部分减免",
+    "apply_mode": "随网申自动评定",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "typical_deadline": "按三学期制分轮截止（T1/T2/T3 开学前 2–3 个月）",
+    "summary": "International Student Award 固定减免 15% 全程学费；优秀者可申请 A$20,000/年或全额学费奖"
+  },
+  {
+    "region": "新西兰",
+    "name_zh": "新西兰国际博士生本国同价政策（Domestic Fees for PhD）",
+    "coverage": "免学费/高额",
+    "apply_mode": "随网申自动评定",
+    "degrees": [
+      "phd"
+    ],
+    "typical_deadline": "全年滚动开放申请（叠加校奖需关注各校轮次）",
+    "summary": "国际博士生自动享受与新西兰本国学生同等超低学费（约 NZ$7,000–8,500/年，折合 3.2 万人民币）+ 配偶开放工签"
+  },
+  {
+    "region": "瑞典",
+    "name_zh": "瑞典学院全球专业人士全额奖学金（SI Scholarship）",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "master"
+    ],
+    "typical_deadline": "每年 2 月中旬（高校网申截止 1 月 15 日）",
+    "summary": "全额覆盖瑞典高校硕士学费 + SEK 12,000/月生活津贴 + 一次性旅费补助 + 医疗保险"
+  },
+  {
+    "region": "丹麦",
+    "name_zh": "丹麦政府非欧盟优秀硕士奖学金（Danish Government Scholarships）",
+    "coverage": "免学费/高额",
+    "apply_mode": "随网申自动评定",
+    "degrees": [
+      "master"
+    ],
+    "typical_deadline": "每年 1 月 15 日（秋季入学）",
+    "summary": "全额或部分学费减免，部分名额叠加月度生活补助（由哥本哈根大学、DTU、奥胡斯大学等直接评定）"
+  },
+  {
+    "region": "意大利",
+    "name_zh": "意大利大区政府助学金（DSU Regional Scholarship）",
+    "coverage": "全额",
+    "apply_mode": "独立官方通道",
+    "degrees": [
+      "bachelor",
+      "master"
+    ],
+    "typical_deadline": "每年 7 月 – 9 月（依各大区机构）",
+    "summary": "全免公立大学学费 + 免费或低价学生宿舍 + 食堂餐补 + 最高约 €6,000–7,000/年生活现金津贴"
+  },
+  {
+    "region": "日本",
+    "name_zh": "日本 JASSO 自费外国人留学生学习奖励费",
+    "coverage": "部分减免",
+    "apply_mode": "双同步申请",
+    "degrees": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "typical_deadline": "入学后春季 4–5 月（或 EJU 成绩预约）",
+    "summary": "¥48,000/月学习奖励津贴（发放 6–12 个月，可与日本国公立大学学费减免叠加）"
+  }
+]

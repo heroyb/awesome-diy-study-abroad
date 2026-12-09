@@ -1,0 +1,36 @@
+name: 求补充院校 / 专业
+description: 想查的学校或专业还没收录？告诉我们，核对官网后补录。
+title: "[补充] "
+labels: [school-request]
+body:
+  - type: input
+    id: school
+    attributes:
+      label: 学校名称
+      description: 中文或英文均可
+      placeholder: 例如 University of Edinburgh
+    validations:
+      required: true
+  - type: input
+    id: program
+    attributes:
+      label: 专业 / 项目
+      placeholder: 例如 MSc Data Science
+  - type: dropdown
+    id: degree
+    attributes:
+      label: 学位
+      options: [本科, 硕士, 博士, 不确定]
+  - type: input
+    id: url
+    attributes:
+      label: 官网链接（可选）
+      placeholder: https://
+  - type: textarea
+    id: note
+    attributes:
+      label: 你最想了解的信息
+      description: 例如学费、语言门槛、截止日期、奖学金
+  - type: markdown
+    attributes:
+      value: "请勿填写手机号、身份证号等个人信息。AbroadSail 不设顾问、不代填、不代交、不承诺录取结果。"

@@ -1,0 +1,56 @@
+name: Weekly link audit
+
+# 每周一 02:00 UTC 巡检 README 与 programs.csv 中全部链接；
+# 有失效链接时更新同一个 broken-link issue（不重复开单），全部恢复后自动关闭。
+on:
+  schedule:
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 提取待检链接
+        run: |
+          grep -oE 'https?://[^",)> ]+' data/programs.csv README.md | cut -d: -f2- | sort -u > links.txt
+          wc -l links.txt
+
+      - name: Lychee 链接巡检
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-concurrency 8
+            --timeout 25
+            --max-retries 2
+            --accept 200..=299,403,429
+            --user-agent "Mozilla/5.0 (compatible; AwesomeDIYStudyAbroadLinkCheck/1.0)"
+            links.txt
+          output: lychee-report.md
+          fail: false
+
+      - name: 同步 broken-link issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+        run: |
+          existing=$(gh issue list --label broken-link --state open --json number --jq '.[0].number // empty')
+          if [ "$EXIT_CODE" != "0" ]; then
+            { echo "本周自动巡检发现失效链接（$(date -u +%F)）。修复 data/ 后此 issue 会在下次巡检通过时自动关闭。"; echo; cat lychee-report.md; } > body.md
+            if [ -n "$existing" ]; then
+              gh issue edit "$existing" --body-file body.md
+            else
+              gh issue create --title "每周链接巡检：发现失效链接" --label broken-link --body-file body.md
+            fi
+          elif [ -n "$existing" ]; then
+            gh issue close "$existing" --comment "$(date -u +%F) 巡检全部通过，自动关闭。"
+          fi
