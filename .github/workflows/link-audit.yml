@@ -43,9 +43,24 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
         run: |
+          gh label create broken-link --color B60205 --description "每周巡检发现的失效链接" --force
           existing=$(gh issue list --label broken-link --state open --json number --jq '.[0].number // empty')
           if [ "$EXIT_CODE" != "0" ]; then
-            { echo "本周自动巡检发现失效链接（$(date -u +%F)）。修复 data/ 后此 issue 会在下次巡检通过时自动关闭。"; echo; cat lychee-report.md; } > body.md
+            {
+              echo "本周自动巡检发现失效链接（$(date -u +%F)）。修复 data/ 后此 issue 会在下次巡检通过时自动关闭。"
+              echo
+              if [ -f lychee-report.md ]; then
+                size=$(wc -c < lychee-report.md)
+                if [ "$size" -gt 60000 ]; then
+                  head -c 60000 lychee-report.md
+                  printf "\n\n> 报告超过 60KB（共 %s 字节），已截断；完整报告请查看 Actions 日志。\n" "$size"
+                else
+                  cat lychee-report.md
+                fi
+              else
+                echo "（未生成 lychee-report.md，请查看本次 Actions 日志）"
+              fi
+            } > body.md
             if [ -n "$existing" ]; then
               gh issue edit "$existing" --body-file body.md
             else

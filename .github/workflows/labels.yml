@@ -1,6 +1,7 @@
 name: Sync labels
 
 # 首次推送或手动运行时创建自动化所需标签（issue 表单与巡检依赖这些标签）。
+# 2026-12-29: trigger initial sync to ensure all 4 labels exist.
 on:
   push:
     branches: [main]
